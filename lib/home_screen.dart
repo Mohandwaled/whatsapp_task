@@ -78,34 +78,51 @@ class HomeScreen extends StatelessWidget {
                 isOutcomeMassage: false
                 ,
               ),
-              Row(
-                children: [
-                  TextField(
-                    style: TextStyle(color: Colors.white),
-                    decoration: InputDecoration(
-                      focusedBorder: OutlineInputBorder(
-                        borderSide: const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
-                        borderRadius: BorderRadius.circular(30),
+              Padding(
+                padding: const EdgeInsets.all(16.0),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: TextField(
+                        style: TextStyle(color: Colors.white),
+                        decoration: InputDecoration(
+                          focusedBorder: OutlineInputBorder(
+                            borderSide: const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
+                            borderRadius: BorderRadius.circular(30),
+                          ),
+                          border: OutlineInputBorder(
+                            borderRadius:BorderRadius.circular(30),
+                            borderSide: const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
+                          ),
+                          enabledBorder: OutlineInputBorder(
+                            borderSide:const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
+                            borderRadius: BorderRadius.circular(30),
+                          ),
+                          suffixIcon:  IconButton(onPressed: (){},
+                              icon:ImageIcon(AssetImage("assets/icon_line/Send.png"),
+                                color: Colors.white,) ),
+                          prefixIcon: IconButton(onPressed: (){},
+                              icon:ImageIcon(AssetImage("assets/icon_line/Camera.png"),
+                                color: Colors.white,) ),
+                          hintText: "Type a massage ....",
+                          hintStyle: TextStyle(color: Colors.white)
+                        ),
                       ),
-                      border: OutlineInputBorder(
-                        borderRadius:BorderRadius.circular(30),
-                        borderSide: const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
-                      ),
-                      enabledBorder: OutlineInputBorder(
-                        borderSide:const BorderSide(color: Color(0xFF168C4B),width: 1.0) ,
-                        borderRadius: BorderRadius.circular(30),
-                      ),
-                      suffixIcon:  IconButton(onPressed: (){},
-                          icon:ImageIcon(AssetImage("assets/icon_line/Send.png"),
-                            color: Colors.white,) ),
-                      prefixIcon: IconButton(onPressed: (){},
-                          icon:ImageIcon(AssetImage("assets/icon_line/Camera.png"),
-                            color: Colors.white,) ),
-                      hintText: "Type a massage ....",
-                      hintStyle: TextStyle(color: Colors.white)
                     ),
-                  ),
-                ],
+                    Container(
+                      padding: EdgeInsets.all(8),
+                      margin: EdgeInsets.only(left: 8),
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: Color(0xFF168C4B),
+                        // borderRadius: BorderRadius.circular(100),
+                      ),
+                      child:
+                      IconButton(onPressed: (){}, icon: ImageIcon(AssetImage("assets/icon_line/Mic.png"),
+                          color: Colors.white)),
+                    )
+                  ],
+                ),
               )
 
 
